@@ -36,4 +36,12 @@ W systemie dostępne są następujące widoki:
 
 Zrzuty ekranu znajdują się w pliku PDF: [screenshots_multilib.pdf](./screenshots_multilib.pdf)
 
-## http://multib.ct.ws/
+## Linki
+ http://multib.ct.ws/
+
+## Authors
+Bohdan Sandovenko 73519
+Daniil Mudrak 74047
+Yaroslav Fomichov 73517
+Yevheniia Zalevska 75441
+
